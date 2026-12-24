@@ -12,7 +12,7 @@
     <application
         android:allowBackup="true"
         android:icon="@drawable/ic_launcher_zalo"
-        android:label="Zalo PC"
+        android:label="Zalo"
         android:roundIcon="@drawable/ic_launcher_zalo"
         android:supportsRtl="true"
         android:theme="@style/Theme.Material3.DayNight.NoActionBar"
